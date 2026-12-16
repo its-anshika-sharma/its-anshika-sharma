@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm Anshika Sharma 👋</h1>
+<h1 align="center">Hi, I'm Anshika Sharma </h1>
 
 <h3 align="center">B.Tech Mathematics & Computing | NSUT Delhi '29</h3>
 
@@ -14,7 +14,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
@@ -27,14 +27,14 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
-### 🌐 Open Source
+###  Open Source
 
 **Meridian — AI/ML Dead Reckoning for GNSS-Denied Navigation**
 
 - Team project accepted by AOSSIE.
 - Navigation application designed to use smartphone sensors for dead reckoning when GPS signals are unavailable.
 
-### 🔗 Connect With Me
+###  Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/anshika-sharma-3a3211383">
